@@ -10,10 +10,10 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)](https://ui.shadcn.com/)
 [![Claude](https://img.shields.io/badge/IA-Claude_%7C_OpenAI-D97757?style=flat-square&logo=claude&logoColor=white)](#-assistente-de-ia)
-[![Netlify](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://cerulean-kashata-afef36.netlify.app)
+[![Netlify](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://buildflow-erp.netlify.app/login/)
 [![License: MIT](https://img.shields.io/badge/licença-MIT-blue?style=flat-square)](LICENSE)
 
-[**Ver demonstração**](https://cerulean-kashata-afef36.netlify.app) · [Funcionalidades](#-funcionalidades) · [Assistente de IA](#-assistente-de-ia) · [Como rodar](#-como-rodar)
+[**Ver demonstração**](https://buildflow-erp.netlify.app/login/) · [Funcionalidades](#-funcionalidades) · [Assistente de IA](#-assistente-de-ia) · [Como rodar](#-como-rodar)
 
 <br/>
 
